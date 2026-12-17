@@ -1,11 +1,29 @@
-# Sina Rezghian technical portfolio
+# Sina Rezghian — Technical Portfolio
 
-Static, responsive technical portfolio with a custom editorial visual identity, conceptual project diagrams, and native accessible interactions. No build, third-party scripts, or credentials required. Hosted files live in `dist/`.
+**[Visit the live portfolio →](https://sina-rezghian.github.io/)**
 
-## GitHub Pages
+Personal website showcasing my experience in IT support, network engineering, infrastructure and full-stack development.
 
-Copy the **contents** of `dist/` to the root of a new dedicated repository. Keep other private project repositories private. Publish the repository root with GitHub Pages. Review the portfolio and contact information before making a repository public.
+## Selected projects
 
-## Update
+- [Moadian](https://github.com/sina-rezghian/moadian-showcase) — AI-assisted multi-tenant e-invoicing; commercial project case study.
+- [CyberTwin](https://github.com/sina-rezghian/cybertwin-showcase) — network digital-twin research, currently in development.
 
-Edit `dist/index.html`, `dist/styles.css`, and `dist/script.js`. Project workflow diagrams are code-native and illustrative; CyberTwin's planned stages are explicitly distinguished from implemented work. The original hero artwork is AI-generated. Local fonts are distributed under their respective OFL licenses in `dist/assets/`.
+## Website implementation
+
+A responsive static site built with HTML, CSS and JavaScript. It uses locally hosted fonts and artwork, accessible native interactions and conceptual project diagrams. No build step, external scripts or credentials are required.
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Site content and markup |
+| `styles.css` | Responsive visual design |
+| `script.js` | Navigation and interactions |
+| `assets/` | Images, fonts and other static assets |
+
+## Deployment
+
+GitHub Pages publishes the root of the `main` branch. The site can also be previewed locally using a static HTTP server. The original hero artwork is AI-generated; local fonts are distributed under their respective OFL licenses in `assets/`.
+
+The project diagrams are conceptual. The commercial project implementations are maintained in separate private repositories and are not included here.
+
+[GitHub profile](https://github.com/sina-rezghian) · [LinkedIn](https://www.linkedin.com/in/sina-rezghian-7637b1191/)
