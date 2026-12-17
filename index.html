@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101214">
+<title>Sina Rezghian — Technical Portfolio</title>
+<meta name="description" content="Sina Rezghian — technical support, network engineering and full-stack development. Explore selected projects and hands-on experience.">
+<meta property="og:title" content="Sina Rezghian — Technical Portfolio">
+<meta property="og:description" content="IT support, networking, infrastructure and software engineering.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.png" type="image/png">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="home">
+  <div class="wrap nav-shell">
+    <a class="brand" href="#home" aria-label="Sina Rezghian home">SR<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#projects">Work</a><a href="#experience">Experience</a><a href="#skills">Capabilities</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-contact" href="mailto:sina.rezghian@gmail.com">Email me</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true"><img src="assets/network-hero.webp" alt="" width="1440" height="1080" fetchpriority="high"></div>
+  <div class="hero-copy">
+    <h1 id="hero-title">Sina<br>Rezghian<span>.</span></h1>
+    <p class="role">IT Support <span>·</span> Network Engineering <span>·</span> Full-Stack Development</p>
+    <div class="accent-line"></div>
+    <p class="intro">I connect systems, people and software.</p>
+    <a class="button" href="#projects">Explore my work</a>
+  </div>
+  <p class="hero-note">Based in Tabriz, Iran <span aria-hidden="true">/</span> Open to remote opportunities</p>
+</section>
+<section class="wrap section" id="projects">
+  <div class="section-head"><h2>Selected work<span>.</span></h2><p>Practical, technical projects that solve real operational needs.</p></div>
+  <article class="project">
+    <div class="project-copy">
+      <div class="accent-line"></div>
+      <h3>Moadian</h3>
+      <p class="project-subtitle">AI-assisted multi-tenant e-invoicing, with <strong>10 client companies.</strong></p>
+      <p>A unified system for accounting teams to manage taxpayer accounts, structure incoming invoices, and process electronic submissions with human oversight.</p>
+      <p class="project-meta">Commercial project · Bachelor’s project · 2026</p>
+      <details class="project-details"><summary>Technical details</summary><ul><li>Converts text and spreadsheet inputs into structured invoice records.</li><li>Uses AI-assisted catalog matching and flags ambiguous matches for approval.</li><li>Integrates external tax APIs and tracks submission status.</li></ul></details>
+      <div class="stack">React / TypeScript / Electron / NestJS / PostgreSQL / SQLite</div>
+    </div>
+    <div class="project-diagram">
+      <div class="diagram-heading"><h4>Invoice workflow</h4><span>Conceptual architecture</span></div>
+      <div class="workflow" role="list" aria-label="Invoice processing workflow">
+        <div class="step" role="listitem"><span class="step-glyph paper" aria-hidden="true"></span><strong>Receive</strong><small>Text &amp; spreadsheets</small></div>
+        <div class="step" role="listitem"><span class="step-glyph match" aria-hidden="true"></span><strong>Structure &amp; match</strong><small>AI-assisted catalog</small></div>
+        <div class="step" role="listitem"><span class="step-glyph check" aria-hidden="true"></span><strong>Human review</strong><small>Resolve &amp; approve</small></div>
+        <div class="step" role="listitem"><span class="step-glyph cloud" aria-hidden="true"></span><strong>Submit &amp; verify</strong><small>Tax API &amp; status</small></div>
+      </div>
+      <div class="diagram-heading architecture-title"><h4>Multi-tenant architecture</h4></div>
+      <div class="architecture">
+        <div class="arch-client"><div>Taxpayer A</div><div>Taxpayer B</div><div>Taxpayer …</div></div>
+        <div class="arch-wire" aria-hidden="true"><i></i></div>
+        <div class="arch-core"><div><strong>Accounting app</strong><small>Tenant isolation</small></div><div><strong>AI matching</strong><small>Human validation</small></div><div><strong>Invoice service</strong><small>API integration</small></div></div>
+        <div class="arch-wire straight" aria-hidden="true"><i></i></div>
+        <div class="arch-end"><strong>Tax system</strong><small>Status feedback</small></div>
+      </div>
+      <p class="diagram-note">Each taxpayer account remains separate within one accounting workflow.</p>
+    </div>
+  </article>
+  <article class="project">
+    <div class="project-copy">
+      <div class="accent-line"></div>
+      <h3>CyberTwin</h3>
+      <p class="project-subtitle">Network digital-twin research — <strong>in development.</strong></p>
+      <p>Reconstructs authorized network environments into logical graphs of assets, services and observed relationships, providing a foundation for future isolated testing.</p>
+      <p class="project-meta">Cybersecurity research · Ongoing</p>
+      <details class="project-details"><summary>Technical details</summary><ul><li>Implemented a Python-based scanner agent foundation for authorized discovery.</li><li>Models network evidence and distinguishes observations from hypotheses.</li><li>Digital-twin generation, lab orchestration, validation and reporting are planned.</li></ul></details>
+      <div class="stack">Python / Nmap / Network modeling / Graph data / Local LLMs</div>
+    </div>
+    <div class="project-diagram">
+      <div class="diagram-heading"><h4>Development roadmap</h4><span>Implemented vs. planned</span></div>
+      <div class="workflow twin-flow" role="list" aria-label="CyberTwin development roadmap">
+        <div class="step ready" role="listitem"><span class="step-glyph radar" aria-hidden="true"></span><strong>Network discovery</strong><small>Implemented</small></div>
+        <div class="step future" role="listitem"><span class="step-glyph match" aria-hidden="true"></span><strong>Digital twin</strong><small>Planned</small></div>
+        <div class="step future" role="listitem"><span class="step-glyph lab" aria-hidden="true"></span><strong>Lab orchestration</strong><small>Planned</small></div>
+        <div class="step future" role="listitem"><span class="step-glyph check" aria-hidden="true"></span><strong>Validation</strong><small>Planned</small></div>
+      </div>
+      <div class="diagram-heading architecture-title"><h4>Scanner foundation</h4></div>
+      <div class="architecture twin-architecture">
+        <div class="arch-end"><strong>Authorized network</strong><small>Read-only discovery</small></div>
+        <div class="arch-wire straight" aria-hidden="true"><i></i></div>
+        <div class="arch-core twin-core"><div><strong>Scanner agent</strong><small>Evidence collection</small></div><div><strong>Logical graph</strong><small>Assets &amp; services</small></div></div>
+        <div class="arch-wire" aria-hidden="true"><i></i></div>
+        <div class="arch-client"><div>Observations</div><div>Relationships</div><div>Hypotheses</div></div>
+      </div>
+      <p class="diagram-note">Current implementation: scanner foundation. Subsequent research stages are not yet implemented.</p>
+    </div>
+  </article>
+</section>
+<section class="wrap section split-section" id="experience">
+  <div class="section-label"><h2>Experience<span>.</span></h2><p>From frontline troubleshooting to systems and software.</p></div>
+  <div class="experience-list">
+    <article class="job"><div class="job-title"><time>Mar 2024 – Nov 2026</time><h3>Technical Support Specialist</h3><span>Technology company · Contract · UK market</span></div><div class="job-body"><p>Provided first- and second-line technical and application support to business users.</p><ul><li>Independently resolved Windows, application and network incidents through remote sessions.</li><li>Diagnosed routing, firewall, connectivity and database issues; escalated sensitive backend and API issues to developers.</li><li>Handled cases via Zoho CRM, AnyDesk, LogMeIn and Supremo in English and Turkish.</li></ul></div></article>
+    <article class="job"><div class="job-title"><time>Jun 2026 – Present</time><h3>Freelance Network Engineer</h3><span>Independent client work</span></div><div class="job-body"><p>Designed and deployed both passive and active network infrastructure.</p><ul><li>Planned topology and structured cabling for a client site.</li><li>Configured Cisco routing and switching, addressed connectivity issues and applied access control practices.</li></ul></div></article>
+    <article class="job"><div class="job-title"><time>2021 – Present</time><h3>Freelance Full-Stack Developer</h3><span>Commercial web &amp; business software</span></div><div class="job-body"><p>Delivered four to five commercial projects, including e-commerce websites and business applications.</p><ul><li>Designed relational data models and built frontend, API and backend features.</li><li>Worked across development and product delivery.</li></ul></div></article>
+  </div>
+</section>
+<section class="wrap section split-section" id="skills">
+  <div class="section-label"><h2>Capabilities<span>.</span></h2><p>Four connected technical disciplines.</p></div>
+  <div class="capabilities">
+    <article><h3>IT &amp; application support</h3><ul><li>Windows and remote administration</li><li>Application troubleshooting &amp; SQL diagnostics</li><li>Zoho CRM, AnyDesk, LogMeIn, Supremo</li></ul></article>
+    <article><h3>Networking &amp; security</h3><ul><li>Cisco IOS, routing &amp; switching, VLANs</li><li>OSPF, EIGRP, NAT/PAT, ACLs, VPN</li><li>Wireshark, Nmap and network diagnostics</li></ul></article>
+    <article><h3>Systems &amp; infrastructure</h3><ul><li>Windows Server, Active Directory, Linux</li><li>VMware vSphere, Synology NAS</li><li>PowerShell, Bash, Docker</li></ul></article>
+    <article><h3>Software engineering</h3><ul><li>React, Next.js, TypeScript, JavaScript</li><li>Python, Django, REST APIs</li><li>PostgreSQL, MySQL, Git &amp; GitHub</li></ul></article>
+  </div>
+</section>
+<section class="wrap section split-section" id="education">
+  <div class="section-label"><h2>Education<span>.</span></h2></div>
+  <div class="education-content">
+    <div class="degree"><p class="project-meta">2022 – 2026</p><h3>BSc, Computer Science</h3><p>Azarbaijan Shahid Madani University</p><p class="muted">Computer networks, databases, software engineering, algorithms, operating systems and mathematics.</p></div>
+    <div class="credentials"><h3>Certifications &amp; training</h3><dl><div><dt>Advanced React</dt><dd>Meta · Coursera</dd></div><div><dt>Networking</dt><dd>TVTO certificates in CCNA and Network+ subject areas · 2026</dd></div><div><dt>Infrastructure training</dt><dd>Windows Server, LPIC-1 coursework and VMware VCA/VCP training</dd></div></dl><h3>Languages</h3><p>English — advanced professional (self-assessed)</p><p>Persian, Azerbaijani and Turkish — native</p></div>
+  </div>
+</section>
+<section class="contact wrap" id="contact">
+  <div class="contact-title"><h2>Let’s build<br>something useful<span>.</span></h2><div class="accent-line"></div></div>
+  <div class="contact-body"><p>If you’re looking for someone who can bridge IT operations, networking and software development, let’s talk.</p><a class="button" href="mailto:sina.rezghian@gmail.com">Contact me</a><div class="links"><a href="https://www.linkedin.com/in/sina-rezghian-7637b1191/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sina-rezghian" target="_blank" rel="noopener noreferrer">GitHub</a><button type="button" class="copy-email" data-email="sina.rezghian@gmail.com">Copy email</button></div><p class="copy-status" aria-live="polite"></p></div>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#home" aria-label="Back to Sina Rezghian home">SR<span>.</span></a><span>© 2026 Sina Rezghian</span><a href="#home">Back to top</a></footer>
+</body>
+</html>
